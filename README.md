@@ -13,7 +13,7 @@ Estudante de **Bacharelado em Ciência da Computação** com foco em **desenvolv
 - **[dfa-trace](https://github.com/DavviOlivv/dfa-trace)** — Simulador e validador de AFD via CLI em **C17** puro, com parsing de `.afd`, tabela contígua de transições e rastro passo a passo.
 - **[huffpack](https://github.com/DavviOlivv/huffpack)** — Compressor lossless via CLI em **C17** com árvore de Huffman, min-heap, I/O bit a bit e validação com ASan/UBSan.
 - **[sudokraft](https://github.com/DavviOlivv/sudokraft)** — Resolvedor e gerador de Sudoku com solução única em **Python 3.12+**, comparando backtracking e heurística MRV.
-- **Monitor de Preços & Alertas** — API REST assíncrona com **FastAPI, Pydantic e SQLite** para rastreamento de URLs, histórico e alertas.
+- **[pricewatch](https://github.com/DavviOlivv/pricewatch)** — API REST assíncrona com **FastAPI, Pydantic e SQLite** para rastreamento de URLs, histórico e alertas.
 
 ---
 
